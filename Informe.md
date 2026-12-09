@@ -1,4 +1,4 @@
-# TAS7 - Dockerizar una app de tarjetas
+# TAS7 - Dockerizar una app de tarjetas con Dockerfile
 
 **Pedro Pozo**
 
